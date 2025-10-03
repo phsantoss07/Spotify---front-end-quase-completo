@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "SPNGf9LwxAsI6D6jzcdd9sIZpuf/EAI8xu3OMb4fqaM=",
+  "Source": "Api  Atividade",
+  "BasePath": "_content/Api  Atividade",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Api  Atividade\\wwwroot",
+      "Source": "Api  Atividade",
+      "ContentRoot": "C:\\Users\\365662624\\Documents\\Api  Atividade\\wwwroot\\",
+      "BasePath": "_content/Api  Atividade",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\365662624\\Documents\\Api  Atividade\\wwwroot\\uploads\\Anotação 2025-09-22 151336.png",
+      "SourceId": "Api  Atividade",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\365662624\\Documents\\Api  Atividade\\wwwroot\\",
+      "BasePath": "_content/Api  Atividade",
+      "RelativePath": "uploads/Anotação 2025-09-22 151336.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\Anotação 2025-09-22 151336.png"
+    },
+    {
+      "Identity": "C:\\Users\\365662624\\Documents\\Api  Atividade\\wwwroot\\uploads\\Anotação 2025-09-24 150743.png",
+      "SourceId": "Api  Atividade",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\365662624\\Documents\\Api  Atividade\\wwwroot\\",
+      "BasePath": "_content/Api  Atividade",
+      "RelativePath": "uploads/Anotação 2025-09-24 150743.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\Anotação 2025-09-24 150743.png"
+    },
+    {
+      "Identity": "C:\\Users\\365662624\\Documents\\Api  Atividade\\wwwroot\\uploads\\random-thoughts-20586.mp3",
+      "SourceId": "Api  Atividade",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\365662624\\Documents\\Api  Atividade\\wwwroot\\",
+      "BasePath": "_content/Api  Atividade",
+      "RelativePath": "uploads/random-thoughts-20586.mp3",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\random-thoughts-20586.mp3"
+    }
+  ]
+}

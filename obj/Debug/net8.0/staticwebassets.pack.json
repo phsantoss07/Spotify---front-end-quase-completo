@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\365662624\\Documents\\Api  Atividade\\wwwroot\\uploads\\Anotação 2025-09-22 151336.png",
+      "PackagePath": "staticwebassets\\uploads\\Anotação 2025-09-22 151336.png"
+    },
+    {
+      "Id": "C:\\Users\\365662624\\Documents\\Api  Atividade\\wwwroot\\uploads\\Anotação 2025-09-24 150743.png",
+      "PackagePath": "staticwebassets\\uploads\\Anotação 2025-09-24 150743.png"
+    },
+    {
+      "Id": "C:\\Users\\365662624\\Documents\\Api  Atividade\\wwwroot\\uploads\\random-thoughts-20586.mp3",
+      "PackagePath": "staticwebassets\\uploads\\random-thoughts-20586.mp3"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Api  Atividade.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Api  Atividade.props",
+      "PackagePath": "build\\Api  Atividade.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Api  Atividade.props",
+      "PackagePath": "buildMultiTargeting\\Api  Atividade.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Api  Atividade.props",
+      "PackagePath": "buildTransitive\\Api  Atividade.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="./Imagens/spotify logo.png" alt="Logo do Spotify" class="header-logo"> 
+        <button id="btn-mostrar-form">Adicionar Nova Música</button>
+    </header>
+
+    <main>
+        
+        <section id="tela-musicas">
+            <h2>Músicas Cadastradas</h2> 
+            <div class="musicas-container">
+            </div>
+        </section>
+
+        <section id="tela-formulario" class="hidden">
+            <h2 id="form-titulo">Adicionar Nova Música</h2>
+            <form id="form-musica">
+                <input type="hidden" id="musica-id"> 
+                
+                <input type="text" id="nome" name="Nome" placeholder="Nome da Música" required>
+                <input type="text" id="artista" name="Artista" placeholder="Artista" required>
+                <input type="number" id="duracao" name="Duracao" placeholder="Duração (em segundos)" required> 
+                <input type="text" id="genero" name="Genero" placeholder="Gênero" required>
+                
+                <label for="imagem">Capa do Álbum:</label>
+                <input type="file" id="imagem" name="Imagem">
+                
+                <label for="musicaArquivo">Arquivo MP3:</label>
+                <input type="file" id="musicaArquivo" name="MusicaArquivo">
+
+                <button type="submit" id="btn-submit">Salvar</button>
+                <button type="button" id="btn-cancelar">Cancelar</button>
+            </form>
+        </section>
+    </main>
+    
+    <div id="player-container">
+        <div id="musica-atual">Nenhuma música tocando</div>
+        <audio id="audio-player" controls></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

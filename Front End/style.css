@@ -1,0 +1,276 @@
+/* ARQUIVO: style.css */
+
+/* =========================================== */
+/* 1. VARIÁVEIS E ESTILO GLOBAL PREMIUM */
+/* =========================================== */
+:root {
+    --bg-dark: #121212; /* Fundo principal */
+    --bg-card: #181818; /* Fundo dos elementos */
+    --bg-card-hover: #282828; /* Fundo ao passar o mouse */
+    --color-green: #1db954; /* Verde do Spotify */
+    --color-text-light: #ffffff;
+    --color-text-subtle: #b3b3b3;
+    --color-text-dark: #000000;
+    --shadow-deep: 0 8px 20px rgba(0, 0, 0, 0.7);
+}
+
+body {
+    font-family: 'Montserrat', sans-serif; 
+    background-color: var(--bg-dark);
+    color: var(--color-text-subtle);
+    margin: 0;
+    padding-bottom: 90px; /* Espaço para o player fixo */
+    transition: background-color 0.3s;
+    min-height: 100vh; 
+    
+    /* CORREÇÃO CRÍTICA 1: Configura o corpo como um container flexível vertical */
+    display: flex;
+    flex-direction: column; 
+}
+
+/* Scrollbar Personalizado (Detalhamento Premium) */
+::-webkit-scrollbar {
+    width: 10px;
+    background-color: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #535353;
+    border-radius: 10px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* =========================================== */
+/* 2. LAYOUT E BOTÕES DE NAVEGAÇÃO (HEADER) */
+/* =========================================== */
+header {
+    background-color: #000000;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #000;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+header .header-logo {
+    width: 120px; 
+    height: auto;
+    filter: brightness(1.1);
+}
+
+main {
+    padding: 30px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: var(--bg-dark);
+    width: 100%;
+    
+    /* CORREÇÃO CRÍTICA 2: Faz o main ocupar todo o espaço vertical livre */
+    flex-grow: 1; 
+}
+
+h2 {
+    color: var(--color-text-light);
+    font-size: 1.5em;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 500px;
+    padding: 10px 20px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#btn-mostrar-form {
+    background-color: var(--color-green);
+    color: var(--color-text-dark);
+}
+
+#btn-mostrar-form:hover {
+    background-color: #1ed760;
+}
+
+/* =========================================== */
+/* 3. CARDS DE MÚSICA (TELA PRINCIPAL) */
+/* =========================================== */
+.musicas-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.musica-card {
+    background-color: var(--bg-card);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: left;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    user-select: none;
+    cursor: default;
+}
+
+.musica-card:hover {
+    background-color: var(--bg-card-hover);
+    box-shadow: var(--shadow-deep);
+}
+
+.musica-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.musica-card h3 {
+    color: var(--color-text-light);
+    font-size: 1em;
+    font-weight: 600;
+    margin: 0 0 3px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.musica-card p {
+    font-size: 0.85em;
+    color: var(--color-text-subtle);
+    margin: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.card-botoes {
+    margin-top: 15px;
+    display: flex;
+    gap: 5px;
+}
+
+.card-botoes button {
+    font-size: 0.75em;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-weight: normal;
+    background-color: #333;
+    color: #fff;
+    flex-grow: 1;
+}
+
+.card-botoes .btn-tocar {
+    background-color: var(--color-green);
+    color: var(--color-text-dark);
+    font-weight: 600;
+}
+
+/* =========================================== */
+/* 4. FORMULÁRIO (ADICIONAR/EDITAR) */
+/* =========================================== */
+#tela-formulario {
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-deep);
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+#form-musica input:not([type="file"]),
+#form-musica label {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+#form-musica input:not([type="file"]) {
+    padding: 12px;
+    border-radius: 4px;
+    border: 1px solid #333;
+    background-color: #333;
+    color: var(--color-text-light);
+    transition: border-color 0.2s;
+}
+
+#form-musica input:not([type="file"]):focus {
+    border-color: var(--color-green);
+    outline: none;
+    box-shadow: 0 0 5px rgba(29, 185, 84, 0.5);
+}
+
+#form-musica input[type="file"] {
+    margin-bottom: 15px;
+}
+
+#form-musica label {
+    color: var(--color-text-light);
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+#form-musica button {
+    display: inline-block;
+    width: auto;
+    margin-top: 15px;
+    margin-right: 10px;
+}
+
+#form-musica #btn-submit {
+    background-color: var(--color-green);
+    color: var(--color-text-dark);
+}
+
+#form-musica #btn-cancelar {
+    background-color: #4a4a4a;
+    color: var(--color-text-light);
+}
+
+/* =========================================== */
+/* 5. PLAYER DE ÁUDIO (RODAPÉ) */
+/* =========================================== */
+#player-container {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #000000;
+    padding: 15px 40px;
+    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    border-top: 2px solid #000000;
+}
+
+#musica-atual {
+    color: var(--color-text-light);
+    font-weight: 600;
+    font-size: 1em;
+    width: 25%;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+#audio-player {
+    width: 65%;
+    margin-left: 20px;
+    filter: invert(1) brightness(0.9);
+}
